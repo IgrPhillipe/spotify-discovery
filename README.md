@@ -41,7 +41,9 @@ yarn start
 cd client
 yarn start
 ```
-- `yarn build` (client): production build in `client/build/`
+
+Other client scripts:
+- `yarn build`: production build in `client/build/`
 
 ## Project Structure
 ```text
