@@ -29,7 +29,7 @@ cd ../client
 yarn install
 ```
 
-The server loads `server/.env` through `dotenv`. The only variable is `PORT`, the port the server listens on (defaults to `3000`). The Spotify redirect URI in the code points to `http://localhost:3000/auth/callback`, so keep the server on port 3000 for the authorization flow to work.
+The server loads `server/.env` through `dotenv`. Fill in `SPOTIFY_CLIENT_ID` and `SPOTIFY_CLIENT_SECRET` with the credentials of an app created in the [Spotify Developer Dashboard](https://developer.spotify.com/dashboard), and register `http://localhost:3000/auth/callback` as its redirect URI. `PORT` is the port the server listens on (defaults to `3000`). The Spotify redirect URI in the code points to `http://localhost:3000/auth/callback`, so keep the server on port 3000 for the authorization flow to work.
 
 ### Running
 ```bash
