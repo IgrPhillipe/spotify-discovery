@@ -1,4 +1,4 @@
-# Spotify Web API
+# Spotify Discovery
 
 Unfinished web app meant to help you discover new artists and music based on your taste, using data from the Spotify API. The Express server implements the Spotify authorization flow; the React client is still the Create React App starter.
 
@@ -20,8 +20,8 @@ Unfinished web app meant to help you discover new artists and music based on you
 
 ### Installation
 ```bash
-git clone git@github.com:IgrPhillipe/spotify-web-api.git
-cd spotify-web-api
+git clone git@github.com:IgrPhillipe/spotify-discovery.git
+cd spotify-discovery
 cd server
 yarn install
 cp .env.example .env
